@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIPASTAV | Stavební společnost</title>
+    <meta
+      name="description"
+      content="MIPASTAV je stavební společnost s tradicí od roku 1996. Výstavba, rekonstrukce, fasády, zateplování a stavební práce."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a href="#home" class="brand" aria-label="MIPASTAV - úvod">
+          <img src="./assets/logo-mipastav-real.jpg" alt="Logo MIPASTAV" class="brand__logo" />
+          <div class="brand__text">
+            <strong>MIPASTAV</strong>
+            <span>stavební společnost od roku 1996</span>
+          </div>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+          <a href="#about">O nás</a>
+          <a href="#services">Služby</a>
+          <a href="#projects">Projekty</a>
+          <a href="#contact">Kontakty</a>
+          <a href="#inquiry">Poptávkový formulář</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero__media">
+            <div class="hero__overlay"></div>
+            <div class="hero__slides" id="hero-slides" aria-label="Fotografie staveb MIPASTAV"></div>
+          </div>
+
+          <div class="hero__content">
+            <h1>MIPASTAV</h1>
+            <p class="hero__lead">
+              MIPASTAV s.r.o. pomáhá realizovat rodinné domy, rekonstrukce, stavební úpravy
+              i&nbsp;firemní projekty s&nbsp;důrazem na kvalitu, termíny a&nbsp;férové jednání.
+            </p>
+            <div class="hero__actions">
+              <a href="#projects" class="button button--primary">Prohlédnout projekty</a>
+              <a href="#contact" class="button button--secondary">Kontaktovat firmu</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--split" id="about">
+          <div class="about-showcase">
+            <div class="about-showcase__intro">
+              <p class="eyebrow">O nás</p>
+              <h3>MIPASTAV s.r.o. staví na poctivé práci a osobním přístupu</h3>
+              <div class="about-showcase__copy">
+                <p>
+                  Každý projekt bereme jako závazek vůči klientovi. Zakládáme si na otevřené
+                  komunikaci, pečlivém provedení a odpovědném přístupu ke každé etapě stavby.
+                </p>
+                <p>
+                  Ať jde o&nbsp;menší úpravy, rekonstrukci domu nebo kompletní realizaci, cílem je
+                  vždy výsledek, který bude dlouhodobě fungovat a&nbsp;dobře vypadat.
+                </p>
+                <p>
+                  Firma MIPASTAV působí na českém trhu stabilně přes 25 let. Svou stavební
+                  činnost započala v&nbsp;roce 1996. Od té doby realizovala velké množství zakázek,
+                  jako jsou výstavby rodinných domů, administrativních objektů, rekonstrukce
+                  interiérů a&nbsp;exteriérů domů či bytů, dále pak realizace půdních vestaveb
+                  a&nbsp;mnoho dalšího.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-showcase__points">
+              <article class="about-point">
+                <h4>Preciznost</h4>
+                <p>Důraz na detail v každé fázi realizace.</p>
+              </article>
+              <article class="about-point">
+                <h4>Spolehlivost</h4>
+                <p>Dodržování dohodnutých termínů a postupů.</p>
+              </article>
+              <article class="about-point">
+                <h4>Komunikace</h4>
+                <p>Jasné informace a průběžný přehled o zakázce.</p>
+              </article>
+
+              <article class="panel panel--authorization">
+                <h3>Autorizace firmy</h3>
+                <p>
+                  V&nbsp;roce 1997 společnost získala Osvědčení o&nbsp;autorizaci v&nbsp;oboru
+                  „pozemní stavby“, vydané Českou komorou autorizovaných inženýrů a&nbsp;techniků
+                  činných ve výstavbě podle zákona ČNR č.&nbsp;360/1992 Sb.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="about-stats">
+            <article class="stats-card">
+              <span>1996</span>
+              <p>Zahájení stavební činnosti</p>
+            </article>
+
+            <article class="stats-card">
+              <span>25+</span>
+              <p>Let zkušeností na českém trhu</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="services">
+          <div class="section-heading">
+            <p class="eyebrow">Služby</p>
+            <h2>Typy zakázek, se kterými pomáháme</h2>
+          </div>
+          <div class="services-grid" id="services-grid"></div>
+        </section>
+
+        <section class="section" id="projects">
+          <div class="section-heading">
+            <p class="eyebrow">Projekty</p>
+            <h2>Kompletní stavební práce od návrhu po realizaci</h2>
+          </div>
+          <div class="projects-intro">
+            <p>
+              Každý projekt může obsahovat více fotografií od začátku stavby až po finální
+              výsledek. Po kliknutí na projekt se otevře detailní galerie.
+            </p>
+          </div>
+          <div class="projects-grid" id="projects-grid"></div>
+        </section>
+
+        <section class="section section--contact" id="contact">
+          <div class="section-heading">
+            <p class="eyebrow">Kontakty</p>
+            <h2>Poptáváte stavební práce? Ozvěte se nám.</h2>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-map">
+              <iframe
+                title="Mapa sídla společnosti MIPASTAV"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1759.4207689194036!2d14.507267958584807!3d50.06556851942745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b92fdebc95469%3A0x1393981c7245186c!2zS3LDoWxvdmlja8OhIDEzODIvMjIsIDEwMCAwMCBTdHJhxaFuaWNl!5e0!3m2!1scs!2scz!4v1776543139869!5m2!1scs!2scz"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="contact-cards">
+              <article class="panel">
+                <h3>Sídlo společnosti</h3>
+                <p>MIPASTAV, s.r.o.<br />Královická 1382/22<br />100 00 Praha 10</p>
+                <p>IČ: 64574423<br />DIČ: CZ64574423</p>
+              </article>
+
+              <article class="panel">
+                <h3>Kancelář společnosti</h3>
+                <p>Královická 1382/22<br />100 00 Praha 10</p>
+              </article>
+
+              <article class="panel">
+                <h3>Kontaktní osoby</h3>
+                <p>
+                  Michal Papež (jednatel společnosti)<br />
+                  <a href="tel:+420604220433">+420 604 220 433</a><br />
+                  <a href="mailto:mipastav@centrum.cz">mipastav@centrum.cz</a>
+                </p>
+                <p>
+                  Ing. Ondřej Papež<br />
+                  <a href="tel:+420604220436">+420 604 220 436</a><br />
+                  <a href="mailto:mipastav@centrum.cz">mipastav@centrum.cz</a>
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--inquiry" id="inquiry">
+          <div class="section-heading">
+            <p class="eyebrow">Poptávkový formulář</p>
+            <h2>Vyplňte nezávaznou poptávku a my se vám ozveme.</h2>
+          </div>
+
+          <div class="inquiry-layout">
+            <div class="panel inquiry-panel">
+              <div class="form-alert" id="form-alert" hidden></div>
+
+              <form
+                class="inquiry-form"
+                id="inquiry-form"
+                action="./submit-demand.php"
+                method="post"
+                enctype="multipart/form-data"
+              >
+                <div class="form-grid">
+                  <label class="form-field">
+                    <span>Jméno a příjmení / Název firmy</span>
+                    <input type="text" name="name" required />
+                  </label>
+
+                  <label class="form-field">
+                    <span>E-mail</span>
+                    <input type="email" name="email" required />
+                  </label>
+
+                  <label class="form-field">
+                    <span>Telefonní číslo</span>
+                    <input type="tel" name="phone" />
+                  </label>
+
+                  <label class="form-field">
+                    <span>Lokalita realizace</span>
+                    <input type="text" name="location" placeholder="Obec nebo PSČ" />
+                  </label>
+
+                  <label class="form-field">
+                    <span>Typ projektu</span>
+                    <select name="project_type" required>
+                      <option value="">Vyberte typ zakázky</option>
+                      <option>Výstavby - realizace na klíč</option>
+                      <option>Rekonstrukce</option>
+                      <option>Zednické práce</option>
+                      <option>Zateplování</option>
+                      <option>Vestavby</option>
+                      <option>Fasády</option>
+                      <option>Jiný typ prací</option>
+                    </select>
+                  </label>
+
+                  <label class="form-field">
+                    <span>Předpokládaný termín realizace</span>
+                    <select name="timeline">
+                      <option value="">Vyberte termín</option>
+                      <option>Co nejdříve</option>
+                      <option>V horizontu 3-6 měsíců</option>
+                      <option>Příští sezónu</option>
+                      <option>Jen zjišťuji cenu</option>
+                    </select>
+                  </label>
+
+                  <label class="form-field form-field--full">
+                    <span>Stručný popis záměru</span>
+                    <textarea
+                      name="description"
+                      rows="6"
+                      placeholder="Popište nám prosím stručně, co potřebujete postavit nebo opravit."
+                      required
+                    ></textarea>
+                  </label>
+
+                  <div class="form-field">
+                    <span>Přílohy / Projektová dokumentace</span>
+                    <input
+                      class="form-file-input"
+                      id="attachment"
+                      type="file"
+                      name="attachment"
+                      accept=".pdf,.jpg,.jpeg,.png,.doc,.docx"
+                    />
+                    <label class="file-picker" for="attachment">
+                      <span class="file-picker__button">Vybrat soubor</span>
+                      <span class="file-picker__name" id="file-name">Soubor nevybrán</span>
+                    </label>
+                  </div>
+
+                  <label class="form-field">
+                    <span>Máte již stavební povolení?</span>
+                    <select name="permit_status">
+                      <option value="">Vyberte možnost</option>
+                      <option>Ano</option>
+                      <option>Ne</option>
+                      <option>V řešení</option>
+                    </select>
+                  </label>
+
+                  <label class="form-field form-field--full">
+                    <span>Předpokládaný rozpočet</span>
+                    <input
+                      type="text"
+                      name="budget"
+                      placeholder="Např. 500 000 - 800 000 Kč"
+                    />
+                  </label>
+                </div>
+
+                <button class="button button--primary form-submit" type="submit">
+                  Odeslat nezávaznou poptávku
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 MIPASTAV, s.r.o. | Vytvořil Kryštof Spíchal &amp; ZAPPLE.</p>
+      </footer>
+    </div>
+
+    <dialog class="project-dialog" id="project-dialog">
+      <button class="dialog-close" type="button" id="dialog-close" aria-label="Zavřít detail">
+        Zavřít
+      </button>
+      <div class="project-dialog__content">
+        <div class="project-dialog__header">
+          <p class="eyebrow" id="dialog-eyebrow">Detail</p>
+          <h3 id="dialog-title"></h3>
+          <p id="dialog-description"></p>
+        </div>
+        <div class="project-gallery" id="project-gallery"></div>
+      </div>
+    </dialog>
+
+    <dialog class="lightbox-dialog" id="lightbox-dialog">
+      <button class="dialog-close" type="button" id="lightbox-close" aria-label="Zavřít fotografii">
+        Zavřít
+      </button>
+      <div class="lightbox-dialog__content">
+        <figure class="lightbox-figure">
+          <img id="lightbox-image" src="" alt="" />
+          <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+      </div>
+    </dialog>
+
+    <script src="./site-content.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
+
